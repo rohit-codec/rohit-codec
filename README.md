@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Rohit
+# Hi 👋, I'm Rohit 
 
 ### Full-Stack Developer (MERN) · Machine Learning Enthusiast · B.Tech CSE Student
 
